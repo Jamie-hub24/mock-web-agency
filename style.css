@@ -1,0 +1,142 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 50px 50px 0 50px;
+  background-color: #faf9f6;
+  display: flex;
+  flex-direction: column;
+  min-height: 95vh;
+}
+.main {
+  flex: 1;
+  
+}
+
+h1 {
+  font-size: 5rem;
+  max-width: 100%;  /* Ensures the header doesn't overflow */
+  white-space: normal;  /* Ensures the text can wrap naturally */
+  overflow-wrap: break-word; /* Keeps whole words intact and wraps when needed */
+  text-align: center; /* Centers the header */
+}
+
+footer {
+  text-align: right;
+  color: midnightblue;
+  clear:both;
+}
+
+.left {
+  float: left;
+}
+
+.right {
+  float: right;
+}
+
+.card {
+  
+  width:45%;
+  
+}
+
+.tile-image {
+  float:left;
+  height: 150px;
+  margin-right: 50px;
+  margin-left:5px;
+
+}
+
+@media (max-width: 600px) and (min-width: 500px)
+{
+  .logo {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  
+  }
+  .card {
+  width: 90%;  /* Card takes up 90% of the screen */
+  
+  display: block;
+  }
+
+  .left {
+    display:block;
+  }
+
+  .right {
+    display:block;
+  }
+
+  .card-title > p {
+    text-align: justify;
+  }
+
+
+}
+
+@media (max-width: 499px) {
+
+  .logo {
+    width: 90%;
+    margin: 0 auto 20px auto; /* centers it */
+    display: block;
+  }
+
+  .left {
+    float: none;
+    display:block;
+  }
+
+  .right {
+    float: none;
+    display:block;
+  }
+
+  .card {
+    width: 90%;         /* Gives it breathing room */
+    margin: 5%;         /* Adds spacing around the whole card */
+    display: block;        /* Stacks cards vertically */
+   
+  }
+
+  .tile-image {
+    display: block;     /* Makes the image take its own line */
+    margin: 0 auto 20px auto;  /* Centers the image with spacing below */
+  }
+
+  body {
+    background-color: aqua;
+  }
+
+  .left {
+    float: none;
+    display:block;
+  }
+
+  .right {
+    float: none;
+    display:block;
+  }
+}
+
+
+.purple-word {
+  color:purple
+}
+
+.footfirstword {
+  color:red;
+  font-weight: bold;
+}
+
+.footsecondword {
+  color: blue;
+  font-weight: bold;
+}
+
+.footthirdword {
+  color: green;
+  font-weight: bold;
+}
